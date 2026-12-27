@@ -1,4 +1,16 @@
-# peel-works
+# Peelworks
+
+A storefront for phone skins and stickers. You can try any design on a 3D phone in the browser, or upload your own photo and place it.
+
+**[Open the store](https://peel-work.com)**
+
+- **Website:** HTML, CSS, and JavaScript on GitHub Pages
+- **Checkout server:** Python, with Stripe payments and customer accounts in SQLite
+- **Hosting:** the server is set up to run on a home Linux machine behind a Cloudflare tunnel
+
+The setup guide is below.
+
+## Setup guide
 
 Website (hosted free on GitHub Pages):
 
